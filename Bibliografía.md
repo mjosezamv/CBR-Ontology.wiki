@@ -7,3 +7,5 @@
 [Paper 3. A System Engineering Approach to Predictive Maintenance Systems from needs and desires to logical architecture.pdf](https://github.com/user-attachments/files/23573118/Paper.3.A.System.Engineering.Approach.to.Predictive.Maintenance.Systems.from.needs.and.desires.to.logical.architecture.pdf)
 
 [Paper 1. Towards multi-model approaches to predictive maintenance A systematic literature survey on diagnostics and pr.pdf](https://github.com/user-attachments/files/23573119/Paper.1.Towards.multi-model.approaches.to.predictive.maintenance.A.systematic.literature.survey.on.diagnostics.and.pr.pdf)
+
+https://arxiv.org/abs/2203.05794
